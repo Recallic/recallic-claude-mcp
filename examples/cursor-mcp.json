@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "recallic": {
+      "command": "/Users/you/.recallic/venv/bin/recallic-mcp",
+      "env": {
+        "RECALLIC_LOCAL_DIR": "/Users/you/.recallic/memory/cursor",
+        "RECALLIC_ONNX_DIR": "/Users/you/.recallic/models",
+        "RECALLIC_AGENT_ID": "cursor"
+      }
+    }
+  }
+}

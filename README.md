@@ -1,5 +1,7 @@
 # Recallic memory for Claude Code, Claude Desktop and Cursor
 
+[![MCP Badge](https://lobehub.com/badge/mcp/recallic-recallic-claude-mcp)](https://lobehub.com/mcp/recallic-recallic-claude-mcp)
+
 Give your AI assistant a long-term memory that lives on your machine. It remembers what you tell it across chats,
 and says "I don't know" when it has no record, instead of guessing.
 
